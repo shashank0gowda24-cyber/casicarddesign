@@ -1,0 +1,250 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Casio Classwiz Payback Programme</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            background-color: #e8e8e8;
+            font-family: Arial, sans-serif;
+            display: flex;
+            justify-content: center;
+            padding: 30px 10px;
+        }
+
+        .poster {
+            width: 440px;
+            min-height: 850px;
+            background: linear-gradient(160deg, #2865c0, #06408e);
+            color: white;
+            text-align: center;
+            padding: 30px 25px;
+            border-radius: 5px;
+            box-shadow: 0 5px 15px #999;
+        }
+
+        .logo {
+            font-size: 45px;
+            font-weight: bold;
+            letter-spacing: -2px;
+            margin-bottom: 18px;
+        }
+
+        .heading {
+            border: 2px dotted #c9d7f0;
+            border-radius: 12px;
+            padding: 12px 5px;
+            margin-bottom: 18px;
+        }
+
+        .heading h1 {
+            color: #ffe77a;
+            font-size: 27px;
+        }
+
+        .heading h2 {
+            color: #d8efff;
+            font-size: 25px;
+            margin-top: 5px;
+        }
+
+        .subtitle {
+            font-size: 18px;
+            font-weight: bold;
+            margin-bottom: 6px;
+        }
+
+        .calculator-name {
+            color: #ffeb86;
+            font-size: 20px;
+            font-weight: bold;
+            margin-bottom: 18px;
+        }
+
+        .calculator {
+            width: 150px;
+            height: 250px;
+            background: #111c32;
+            border: 5px solid #182238;
+            border-radius: 18px;
+            margin: 0 auto 22px;
+            padding: 10px;
+            box-shadow: 0 0 0 2px #5674a4;
+        }
+
+        .calculator-brand {
+            font-size: 10px;
+            font-weight: bold;
+            text-align: left;
+        }
+
+        .screen {
+            height: 65px;
+            background: #d9e8d8;
+            color: #172c31;
+            margin: 12px 0;
+            padding: 8px 4px;
+            font-size: 10px;
+            text-align: left;
+        }
+
+        .keys {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 5px;
+        }
+
+        .keys span {
+            background: #35465c;
+            color: white;
+            border-radius: 50%;
+            font-size: 10px;
+            padding: 5px 0;
+        }
+
+        .tagline {
+            font-size: 17px;
+            margin-bottom: 20px;
+        }
+
+        .cashback {
+            background: #f2f8ee;
+            color: #164a68;
+            border-radius: 3px;
+            padding: 15px 10px;
+        }
+
+        .cashback p {
+            font-size: 15px;
+            margin-bottom: 7px;
+        }
+
+        .cashback-label {
+            display: inline-block;
+            background: #164e91;
+            color: white;
+            border-radius: 20px;
+            padding: 5px 18px;
+            font-weight: bold;
+            margin-bottom: 12px;
+        }
+
+        .qr {
+            width: 115px;
+            height: 115px;
+            display: block;
+            margin: 0 auto 15px;
+        }
+
+        .amount {
+            font-size: 17px;
+        }
+
+        .amount strong {
+            display: block;
+            font-size: 29px;
+            color: #174c91;
+        }
+
+        .note {
+            font-size: 10px;
+            text-align: left;
+            margin-top: 15px;
+            line-height: 1.5;
+            color: #d8e7ff;
+        }
+
+        @media (max-width: 480px) {
+            .poster {
+                width: 100%;
+                padding: 25px 18px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="poster">
+
+        <div class="logo">CASIO</div>
+
+        <div class="heading">
+            <h1>Classwiz Payback</h1>
+            <h2>Programme.</h2>
+        </div>
+
+        <p class="subtitle">
+            Unlock Cashback with every
+        </p>
+
+        <p class="calculator-name">
+            Casio fx-991CW Calculator*
+        </p>
+
+        <div class="calculator">
+            <div class="calculator-brand">CASIO</div>
+
+            <div class="screen">
+                <b>ClassWiz</b><br><br>
+                Calculate smartly
+            </div>
+
+            <div class="keys">
+                <span>SHIFT</span><span>OPTN</span>
+                <span>MENU</span><span>ON</span>
+                <span>7</span><span>8</span>
+                <span>9</span><span>÷</span>
+                <span>4</span><span>5</span>
+                <span>6</span><span>×</span>
+                <span>1</span><span>2</span>
+                <span>3</span><span>−</span>
+                <span>0</span><span>.</span>
+                <span>=</span><span>+</span>
+            </div>
+        </div>
+
+        <p class="tagline">
+            Get rewarded for choosing smart.
+        </p>
+
+        <div class="cashback">
+            <p>Scan to Claim Your</p>
+
+            <div class="cashback-label">
+                CASHBACK
+            </div>
+
+            <!-- Sample QR code -->
+            <img
+                class="qr"
+                src="https://api.qrserver.com/v1/create-qr-code/?size=150x150&data=Casio-Cashback"
+                alt="Cashback QR Code"
+            >
+
+            <div class="amount">
+                Worth up to
+                <strong>₹1695</strong>
+            </div>
+        </div>
+
+        <p class="note">
+            *T&C applies<br>
+            *Product image shown is for representation purpose only.<br>
+            Actual product may vary.
+        </p>
+
+    </div>
+
+</body>
+</html>
+```
